@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarFront</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen bg-slate-950 text-yellow-300">
+
+    <div class="container mx-auto p-6">
+
+        <div class="bg-black border border-yellow-400 rounded-3xl p-6 shadow-2xl">
+
+            <h1 class="text-5xl text-center font-bold mb-2 tracking-widest text-yellow-400">
+                StarFront
+            </h1>
+
+            <p class="text-center text-sm text-slate-300 mb-8 tracking-wide">
+                Personajes de una galaxia muy, muy lejana
+            </p>
+
+            <div id="character-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            </div>
+
+            <div class="flex justify-center gap-4 mt-8">
+                <button id="prev-btn" class="bg-yellow-400 px-5 py-2 rounded-xl shadow font-bold cursor-pointer hover:bg-yellow-300 text-black disabled:bg-gray-600 disabled:text-gray-300 disabled:cursor-not-allowed">
+                    Anterior
+                </button>
+
+                <button id="next-btn" class="bg-yellow-400 px-5 py-2 rounded-xl shadow font-bold cursor-pointer hover:bg-yellow-300 text-black disabled:bg-gray-600 disabled:text-gray-300 disabled:cursor-not-allowed">
+                    Siguiente
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>>
